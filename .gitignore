@@ -9,4 +9,7 @@ __pycache__/
 *.pyc
 input.txt
 env/
-venv/
+venv/out-*/
+data/*/input.txt
+data/*/*.bin
+data/*/*.pkl
